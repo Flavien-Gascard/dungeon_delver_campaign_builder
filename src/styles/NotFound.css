@@ -1,0 +1,50 @@
+.not-found-container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Georgia', serif;
+}
+
+.not-found-content {
+  text-align: center;
+  color: #f5deb3;
+}
+
+.not-found-content h1 {
+  font-size: 6rem;
+  margin: 0;
+  background: linear-gradient(180deg, #ffd700 0%, #f5deb3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.not-found-content p {
+  font-size: 1.5rem;
+  margin: 20px 0 40px 0;
+  opacity: 0.8;
+}
+
+.return-home-btn {
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+  color: #3d2817;
+  border: 2px solid #8b7355;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.return-home-btn:hover {
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 50%, #ffd700 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
